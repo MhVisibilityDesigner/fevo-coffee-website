@@ -1,0 +1,6 @@
+{
+  "name": "Fevo Coffee",
+  "description": "Premium modern digital website for Fevo Coffee, with online menu ordering, admin dashboard, dark mode, gallery, and interactive customer reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
